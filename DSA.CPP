@@ -2,23 +2,15 @@
 using namespace std;
 
 int main() {
-   int arr[6] = {10, 50, 30, 80, 20, 60};
+   int arr1[5] = {50, 20, 40, 10, 30};
+   int arr2[5] ;
 
-   int largest = arr[0];
-   int second = arr[0];
+   cout << " Copy Array : " ;
+   for (int i=0; i<5; i++) {
+      arr2[i] = arr1[i];
 
-   for (int i=0; i<6; i++) {
-      if (arr[i] > largest) {
-         second = largest;
-         largest = arr[i];
-
-      }
-      else if (arr[i] > second){
-         second = arr[i] ;
-      }
-      
+      cout <<arr2[i] <<" " ;
    }
-   cout <<second;
 
    return 0;
 }
